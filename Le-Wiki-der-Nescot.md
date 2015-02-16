@@ -54,3 +54,4 @@ Remember, We will crush team Alpha if we put some effort into this!
 Thanks for reading.
 
 Get Started with this project: https://github.com/josh1600/nescot/
+See the Task Scenario: https://github.com/josh1600/nescot/wiki/The-Task-Scenario
