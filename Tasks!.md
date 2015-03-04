@@ -35,8 +35,6 @@ d)	A level 1 Data Flow Diagram (DFD)
 
 ***
 
-## Future Tasks
-
 ### Task 3
 
 For this task, produce a report analysing the server side and client side functionalities in your proposed web application. (AC -2.2)(D2)
@@ -60,15 +58,13 @@ Produce an ERD, a data dictionary and design sketches of forms that would be use
 
 **Hand in date: 12/03/2015**
 
-
 ***
 
 **Milestone 1 Submission: 19/03/2015**
- 
-***
 
 ***
 
+## Future Tasks
 
 # Milestone 2:
 
