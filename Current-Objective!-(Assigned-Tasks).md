@@ -1,7 +1,8 @@
-This is our current task:
+This is our current task 2:
 (Focus on sections A & C) [Link to Task 2](https://github.com/josh1600/nescot/wiki/Tasks!#task-2)
-We have Completed/Started task B.
+We have Completed/Started task 2 part B.
 
+Please also complete Task 3!
 ***
 
 **Notes**
