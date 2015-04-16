@@ -1,6 +1,16 @@
 This is a guide on how to view and modify the web-application. :)
 ___
 
+## New Plan!
+We will be updating this repository and viewing the latest updated version here: http://webs.amazewebs.com/
+Please contact josh for your ftp account and also for any queries or support.
+
+Use Filezilla to connect your ftp to the project FTP. Use: http://sourceforge.net/projects/filezilla/files/FileZilla_Client/3.10.3/FileZilla_3.10.3_win64-setup.exe/download
+
+
+
+
+
 To view the web-application you will need to download the zip file: https://github.com/josh1600/nescot/archive/master.zip
 
 ___
